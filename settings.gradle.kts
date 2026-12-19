@@ -11,7 +11,7 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        // Legacy Xposed API 82 (didukung LSPosed/Vector).
+        // Legacy Xposed API 82 (supported by LSPosed / Vector).
         maven("https://api.xposed.info/") {
             content { includeGroup("de.robv.android.xposed") }
         }
@@ -19,4 +19,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "StatusBarHider"
-include(":app")
+include(":app", ":lite", ":shizuku")
